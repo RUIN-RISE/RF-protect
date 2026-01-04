@@ -6,3 +6,5 @@ rf-protect-main/
 test.py
 *.pth
 *.zip
+models/*
+Radar_data
